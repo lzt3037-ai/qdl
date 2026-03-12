@@ -8,7 +8,7 @@ import (
 	"net/url"
 	"os"
 	"path/filepath"
-	"res-downloader/core/shared"
+	"qdl/core/shared"
 	"strings"
 	"sync"
 	"time"

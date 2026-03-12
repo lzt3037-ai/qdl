@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=qdl
+Comment=This is a high-value and high-performance and diverse resource downloader called qdl
+Exec=qdl
+Icon=qdl.png
+Terminal=false
+Categories=Utility;

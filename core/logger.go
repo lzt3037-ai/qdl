@@ -6,7 +6,7 @@ import (
 	"io"
 	"os"
 	"path/filepath"
-	"res-downloader/core/shared"
+	"qdl/core/shared"
 )
 
 type Logger struct {

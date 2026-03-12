@@ -1,20 +1,20 @@
 <div align="center">
 
-<a href="https://github.com/putyy/res-downloader"><img src="build/appicon.png" width="120"/></a>
-<h1>res-downloader</h1>
-<h4>📖 English | <a href="https://github.com/putyy/res-downloader/blob/master/README.md">中文</a></h4>
+<a href="https://github.com/lzt3037-ai/qdl"><img src="build/appicon.png" width="120"/></a>
+<h1>qdl</h1>
+<h4>📖 English | <a href="https://github.com/lzt3037-ai/qdl/blob/master/README.md">中文</a></h4>
 
-[![GitHub stars](https://img.shields.io/github/stars/putyy/res-downloader)](https://github.com/putyy/res-downloader/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/putyy/res-downloader)](https://github.com/putyy/res-downloader/fork)
-[![GitHub release](https://img.shields.io/github/release/putyy/res-downloader)](https://github.com/putyy/res-downloader/releases)
-![GitHub All Releases](https://img.shields.io/github/downloads/putyy/res-downloader/total)
-[![License](https://img.shields.io/github/license/putyy/res-downloader)](https://github.com/putyy/res-downloader/blob/master/LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/lzt3037-ai/qdl)](https://github.com/lzt3037-ai/qdl/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/lzt3037-ai/qdl)](https://github.com/lzt3037-ai/qdl/fork)
+[![GitHub release](https://img.shields.io/github/release/lzt3037-ai/qdl)](https://github.com/lzt3037-ai/qdl/releases)
+![GitHub All Releases](https://img.shields.io/github/downloads/lzt3037-ai/qdl/total)
+[![License](https://img.shields.io/github/license/lzt3037-ai/qdl)](https://github.com/lzt3037-ai/qdl/blob/master/LICENSE)
 
 </div>
 
 ---
 
-### 🎉 Aixiang Resource Downloader
+### 🎉 qdl
 
 > A cross-platform resource downloader built with Go + [Wails](https://github.com/wailsapp/wails).  
 Clean UI, easy to use, and supports a wide range of resource sniffing and downloading.
@@ -30,13 +30,13 @@ Clean UI, easy to use, and supports a wide range of resource sniffing and downlo
 ## 📚 Docs & Versions
 
 - 📘 [Online Documentation (Chinese)](https://res.putyy.com/)
-- 🧩 [Mini Version Ui Display using default browser](https://github.com/putyy/res-downloader) ｜ [Old Electron Version Support Win7](https://github.com/putyy/res-downloader/tree/old)
+- 🧩 [Mini Version Ui Display using default browser](https://github.com/lzt3037-ai/qdl) ｜ [Old Electron Version Support Win7](https://github.com/lzt3037-ai/qdl/tree/old)
 - 💬 [Join the User Group (Chinese)](https://www.putyy.com/app/admin/upload/img/20250418/6801d9554dc7.webp)
   > *If full, you can add WeChat `AmorousWorld` with a note “github”*
 
 ## 🧩 Download Links
 
-- 🆕 [Download from GitHub](https://github.com/putyy/res-downloader/releases)
+- 🆕 [Download from GitHub](https://github.com/lzt3037-ai/qdl/releases)
 - 🆕 [Download via Lanzou Cloud (Password: 9vs5)](https://wwjv.lanzoum.com/b04wgtfyb)
 - ⚠️ *Windows 7 users: Please use version `2.3.0`*
 
@@ -87,7 +87,7 @@ Clean UI, easy to use, and supports a wide range of resource sniffing and downlo
 
 ### 🧠 More Questions?
 
-- [GitHub Issues](https://github.com/putyy/res-downloader/issues)
+- [GitHub Issues](https://github.com/lzt3037-ai/qdl/issues)
 - [Aixiang Forum Thread (Chinese)](https://s.gowas.cn/d/4089)
 
 ## 💡 Principles & Motivation

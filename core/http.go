@@ -11,7 +11,7 @@ import (
 	"net/url"
 	"os"
 	"path/filepath"
-	"res-downloader/core/shared"
+	"qdl/core/shared"
 	"strings"
 
 	"github.com/wailsapp/wails/v2/pkg/runtime"
@@ -55,7 +55,7 @@ func (h *HttpServer) run() {
 
 func (h *HttpServer) downCert(w http.ResponseWriter, r *http.Request) {
 	w.Header().Set("Content-Type", "application/x-x509-ca-data")
-	w.Header().Set("Content-Disposition", "attachment;filename=res-downloader-public.crt")
+	w.Header().Set("Content-Disposition", "attachment;filename=qdl-public.crt")
 	w.Header().Set("Content-Transfer-Encoding", "binary")
 	w.Header().Set("Content-Length", fmt.Sprintf("%d", len(appOnce.PublicCrt)))
 	w.WriteHeader(http.StatusOK)
@@ -394,7 +394,7 @@ func (h *HttpServer) batchExport(w http.ResponseWriter, r *http.Request) {
 		h.error(w, err.Error())
 		return
 	}
-	fileName := filepath.Join(globalConfig.SaveDirectory, "res-downloader-"+shared.GetCurrentDateTimeFormatted()+".txt")
+	fileName := filepath.Join(globalConfig.SaveDirectory, "qdl-"+shared.GetCurrentDateTimeFormatted()+".txt")
 	err := os.WriteFile(fileName, []byte(data.Content), 0644)
 	if err != nil {
 		h.error(w, err.Error())

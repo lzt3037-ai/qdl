@@ -1,4 +1,4 @@
-module res-downloader
+module qdl
 
 go 1.22.0
 

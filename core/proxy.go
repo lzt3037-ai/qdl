@@ -7,8 +7,8 @@ import (
 	"net"
 	"net/http"
 	"net/url"
-	"res-downloader/core/plugins"
-	"res-downloader/core/shared"
+	"qdl/core/plugins"
+	"qdl/core/shared"
 	"strings"
 	"time"
 

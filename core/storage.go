@@ -3,7 +3,7 @@ package core
 import (
 	"os"
 	"path"
-	"res-downloader/core/shared"
+	"qdl/core/shared"
 )
 
 type Storage struct {

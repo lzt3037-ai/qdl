@@ -6,7 +6,7 @@ import (
 	gonanoid "github.com/matoous/go-nanoid/v2"
 	"net/http"
 	"path/filepath"
-	"res-downloader/core/shared"
+	"qdl/core/shared"
 	"strconv"
 	"strings"
 )

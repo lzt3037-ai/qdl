@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=qdl
+Comment=This is a high-value and high-performance and diverse resource downloader called qdl
+Exec=/usr/bin/qdl
+Icon=/usr/share/icons/hicolor/256x256/apps/qdl
+Terminal=false
+Categories=Utility;

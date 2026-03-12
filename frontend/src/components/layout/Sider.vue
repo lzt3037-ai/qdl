@@ -3,7 +3,7 @@
     <Screen v-if="envInfo.platform!=='darwin'"></Screen>
     <div class="w-full flex flex-row items-center justify-center pt-5" :class="envInfo.platform==='darwin' ? 'pt-8' : 'pt-2'">
       <div class="relative flex items-center justify-center cursor-pointer" @click="handleFooterUpdate('github')">
-        <img class="w-12 h-12 rounded-full transition-transform duration-300 hover:scale-105 dark" src="@/assets/image/logo.png" alt="res-downloader logo"/>
+        <img class="w-12 h-12 rounded-full transition-transform duration-300 hover:scale-105 dark" src="@/assets/image/logo.png" alt="qdl logo"/>
         <span class="absolute right-[-25px] top-0 font-semibold rounded-full bg-red-500 text-white dark:bg-red-600 dark:text-gray-100 text-[10px] px-1.5 py-0.5 animate-pulse" v-if="showUpdate">
             New
         </span>
@@ -166,7 +166,7 @@ const handleFooterUpdate = (key: string, item?: MenuOption) => {
   }
 
   if (key === "github") {
-    BrowserOpenURL("https://github.com/putyy/res-downloader")
+    BrowserOpenURL("https://github.com/lzt3037-ai/qdl")
     return
   }
 

@@ -10,7 +10,7 @@ import (
 	"os"
 	"path/filepath"
 	"regexp"
-	"res-downloader/core/shared"
+	"qdl/core/shared"
 	"strconv"
 	"strings"
 	"sync"
